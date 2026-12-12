@@ -27,7 +27,7 @@ We trained five paired arms on the same 12-layer, `d=768`, 1024-context backbone
 
 **Conclusion: at the scale and data covered by this study, the ring-FFN hypothesis is falsified.**
 
-- The cleanest isolated comparison, **R4S vs A**, differs only in the FFN graph; parameters, MACs, and attention are identical. The ring arm is worse by **+0.1340 nats (ppl +14.3%)** and trains **2.1× slower**.
+- The cleanest isolated comparison, **R4S vs A**, differs only in the FFN graph by design; parameters, MACs, and attention structure are identical. The ring arm is worse by **+0.1340 nats (ppl +14.3%)** and trains **2.1× slower**.
 - The equal-total-budget comparison, **S4 vs D0**, is worse by **+0.1501 nats (ppl +16.2%)** and **3.2× slower**. Fixing the head partition (S4H12) still leaves **+0.1083 nats** and **3.1× slower**.
 - A structural audit shows the ring prior **is partially learned** (channel correlation decays with ring distance), but the effect is weak and buys no validation loss. Structure forming is not the same as structure being useful.
 - Equal parameters imply equal MACs; the ring is slower to train and only ties dense at decode. Even at equal quality it would have no deployment advantage. On this quality–cost plane, dense arms **dominate every ring arm**.
