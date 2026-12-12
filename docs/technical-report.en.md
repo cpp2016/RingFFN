@@ -535,7 +535,7 @@ RingFFN/
 ├── results/
 │   ├── summary.csv          # main result table
 │   ├── benchmarks/          # MPS benchmarks and lm-eval smoke output
-│   └── logs/                # per-step logs for every run
+│   └── logs/                # per-step logs (D0 left TensorBoard only; see Appendix B)
 ├── docs/
 │   ├── technical-report.zh.md
 │   ├── technical-report.en.md
@@ -545,7 +545,7 @@ RingFFN/
 └── README.md
 ```
 
-**Data and checkpoints are not distributed** (4.6 GB token stream plus hundreds of MB of checkpoints). Logs, summary tables, and benchmark JSON are included, which is enough to verify every number in this report.
+**Data and checkpoints are not distributed** (4.6 GB token stream plus hundreds of MB of checkpoints). Per-step logs, summary tables, and benchmark JSON are included, which is enough to check the numbers in this report. The one exception is D0, which left only TensorBoard event files; its fixed-slice value is recorded in Appendix B and `results/summary.csv`.
 
 Code repository: https://github.com/SilicMind/RingFFN
 <!-- TODO: replace with the final URL before publication; add LICENSE and contact -->

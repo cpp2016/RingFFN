@@ -534,7 +534,7 @@ RingFFN/
 ├── results/
 │   ├── summary.csv          # 主结果表
 │   ├── benchmarks/          # MPS 基准与 lm-eval 冒烟
-│   └── logs/                # 每个 run 的逐 step 日志
+│   └── logs/                # 逐 step 日志（D0 仅存 TensorBoard，见附录 B）
 ├── docs/
 │   ├── technical-report.zh.md
 │   ├── technical-report.en.md
@@ -544,7 +544,7 @@ RingFFN/
 └── README.md
 ```
 
-**数据与检查点不随仓库分发**（4.6 GB token 流 + 数百 MB 检查点）。日志、汇总表、基准 JSON 已包含，足以核对本报告的每个数字。
+**数据与检查点不随仓库分发**（4.6 GB token 流 + 数百 MB 检查点）。逐 step 日志、汇总表与基准 JSON 已包含，足以核对本报告的数字；唯一例外是 D0，它只留下了 TensorBoard 事件文件，其固定切片数值记录在附录 B 与 `results/summary.csv` 中。
 
 代码仓库：https://github.com/SilicMind/RingFFN
 <!-- TODO: 发布前替换为最终地址；补充 LICENSE 与联系方式 -->
