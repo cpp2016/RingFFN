@@ -1,0 +1,21 @@
+{
+  "kind": "ring_row",
+  "parameters": 84757248,
+  "batch_size": 1,
+  "seq_len": 1024,
+  "device": "mps",
+  "precision": "bf16",
+  "mean_step_seconds": 0.438539138995111,
+  "tokens_per_second": 2335.0253351307283,
+  "times_seconds": [
+    0.4511417499743402,
+    0.43160529201850295,
+    0.4328703749924898
+  ],
+  "losses": [
+    10.01165771484375,
+    9.777008056640625,
+    9.587677001953125
+  ],
+  "mps_allocated_bytes": 1588384000
+}

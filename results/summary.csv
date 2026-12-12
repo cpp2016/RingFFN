@@ -1,0 +1,7 @@
+arm,description,family,params,ffn_params_per_layer,val_loss_fixed,val_ppl,train_tokens,wall_clock_hours,tokens_per_second,peak_mem_gb,run
+A_s1,FFN budget 2.65M/layer; primary dense baseline,dense,84757248,2654208,4.0369,56.65,500170752,8.5,16307,,02_pilot_A_s1
+R4S,"dense attention + sliding ring FFN (h=6144, N_up=192, N_down=384)",ring,84757248,2654208,4.1709,64.77,500170752,17.73,7833,22.45,pilot_R4S_s0
+D0,dense control at the 12d^2/layer budget,dense,109530000,4718592,3.9507,51.97,500170752,9.5,13700,,
+S4,"a=1/4: d1=1536, h1=4096, all windows 1/4",ring,111910000,4718592,4.1008,60.39,500170752,27.23,5120,26.83,pilot_S4_s0
+S4H12,S4 with 12 heads x 128 instead of 24 x 64,ring,111910000,4718592,4.059,57.92,500170752,26.69,5196,25.23,pilot_S4H12_s0
+R4,"block-shared semantics; invalidated, kept as provenance",invalid,84757248,2654208,4.1724,64.87,500170752,11.61,11965,,01_pilot_R4_s0

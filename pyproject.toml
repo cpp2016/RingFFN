@@ -1,0 +1,24 @@
+[project]
+name = "ringffn"
+version = "0.1.0"
+description = "RingFFN bilingual pretraining and efficiency experiments"
+requires-python = ">=3.12"
+dependencies = [
+  "torch>=2.6",
+  "numpy>=2.0",
+  "pyarrow>=18",
+  "tokenizers>=0.21",
+  "sentencepiece>=0.2",
+  "transformers>=4.48",
+  "datasets>=3.0",
+  "huggingface-hub>=0.27",
+  "accelerate>=1.0",
+  "safetensors>=0.5",
+  "lm-eval>=0.4.6",
+  "pyyaml>=6.0",
+  "psutil>=6.0",
+  "tqdm>=4.66",
+]
+
+[tool.uv]
+package = false

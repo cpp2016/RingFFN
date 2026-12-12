@@ -1,0 +1,36 @@
+run_name: smoke_tiny_ring_c
+output_dir: runs/smoke_tiny_ring_c
+train_bin: data/tinycorpus/tokens_smoke/train.bin
+val_bin: data/tinycorpus/tokens_smoke/val.bin
+seq_len: 256
+micro_batch_size: 8
+grad_accum: 4
+steps: 100
+warmup_steps: 10
+learning_rate: 0.0006
+min_lr_ratio: 0.1
+weight_decay: 0.1
+grad_clip: 1.0
+betas: [0.9, 0.999]
+seed: 1234
+device: mps
+precision: bf16
+log_every: 1
+eval_every: 25
+val_batches: 8
+model:
+  vocab_size: 32000
+  d_model: 256
+  n_layers: 4
+  n_heads: 4
+  max_seq_len: 256
+  norm_eps: 1.0e-5
+  rope_theta: 10000.0
+  tie_word_embeddings: true
+  ffn:
+    kind: ring_block
+    d_ff: 1024
+    window: 128
+    step: 64
+    rank: 232
+    seed: 0

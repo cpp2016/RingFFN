@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.DS_Store
+
+# data, checkpoints and raw run artifacts are not distributed
+data/
+checkpoints/
+runs/
+runs_archive/
+logs/
+*.npz
+*.bin
+*.safetensors

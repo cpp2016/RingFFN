@@ -1,0 +1,5 @@
+mlx>=0.32.5
+numpy>=2.0
+tokenizers>=0.21
+pyarrow>=18
+tensorboardX>=2.6
