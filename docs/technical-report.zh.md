@@ -6,8 +6,7 @@
 **日期：2026 年 12 月**
 **版本：v1.0（负结果报告）**
 
-**代码仓库：** https://github.com/SilicMind/RingFFN
-<!-- TODO: 发布前替换为最终 GitHub 地址 -->
+**代码仓库：** https://github.com/cpp2016/RingFFN
 
 ---
 
@@ -546,8 +545,7 @@ RingFFN/
 
 **数据与检查点不随仓库分发**（4.6 GB token 流 + 数百 MB 检查点）。逐 step 日志、汇总表与基准 JSON 已包含，足以核对本报告的数字；唯一例外是 D0，它只留下了 TensorBoard 事件文件，其固定切片数值记录在附录 B 与 `results/summary.csv` 中。
 
-代码仓库：https://github.com/SilicMind/RingFFN
-<!-- TODO: 发布前替换为最终地址；补充 LICENSE 与联系方式 -->
+代码仓库：https://github.com/cpp2016/RingFFN
 
 ---
 
@@ -560,7 +558,7 @@ RingFFN/
   year   = {2026},
   month  = {12},
   note   = {Negative result report; 0.5B-token paired experiments at 85--112M parameters},
-  url    = {https://github.com/SilicMind/RingFFN}
+  url    = {https://github.com/cpp2016/RingFFN}
 }
 ```
 

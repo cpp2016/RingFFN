@@ -6,8 +6,7 @@
 **Date: December 2026**
 **Version: v1.0 (negative result)**
 
-**Code repository:** https://github.com/SilicMind/RingFFN
-<!-- TODO: replace with the final GitHub URL before publication -->
+**Code repository:** https://github.com/cpp2016/RingFFN
 
 ---
 
@@ -547,8 +546,7 @@ RingFFN/
 
 **Data and checkpoints are not distributed** (4.6 GB token stream plus hundreds of MB of checkpoints). Per-step logs, summary tables, and benchmark JSON are included, which is enough to check the numbers in this report. The one exception is D0, which left only TensorBoard event files; its fixed-slice value is recorded in Appendix B and `results/summary.csv`.
 
-Code repository: https://github.com/SilicMind/RingFFN
-<!-- TODO: replace with the final URL before publication; add LICENSE and contact -->
+Code repository: https://github.com/cpp2016/RingFFN
 
 ---
 
@@ -561,7 +559,7 @@ Code repository: https://github.com/SilicMind/RingFFN
   year   = {2026},
   month  = {12},
   note   = {Negative result report; 0.5B-token paired experiments at 85--112M parameters},
-  url    = {https://github.com/SilicMind/RingFFN}
+  url    = {https://github.com/cpp2016/RingFFN}
 }
 ```
 

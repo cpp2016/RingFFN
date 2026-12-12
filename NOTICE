@@ -1,0 +1,16 @@
+RingFFN
+Copyright 2026 SilicMind (硅心实验室)
+
+This product includes software and research artifacts developed by
+SilicMind (硅心实验室) and released as a negative-result technical
+report on ring-local feed-forward connectivity.
+
+The code is licensed under the Apache License, Version 2.0. See LICENSE.
+The text of docs/technical-report.en.md and docs/technical-report.zh.md
+may be reused with attribution to SilicMind (硅心实验室).
+
+Third-party components retain their own licenses:
+  - MLX (Apple Inc.), Apache License 2.0
+  - PyTorch (Meta Platforms, Inc.), BSD-style license
+  - HuggingFace tokenizers / datasets, Apache License 2.0
+  - falcon-refinedweb corpus (TiiUAE), ODC-By 1.0

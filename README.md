@@ -92,10 +92,13 @@ Tokenized data and checkpoints are not distributed. The pipeline is in `mlx/toke
   author = {{SilicMind (硅心实验室)}},
   year   = {2026},
   month  = {12},
-  url    = {https://github.com/SilicMind/RingFFN}
+  url    = {https://github.com/cpp2016/RingFFN}
 }
 ```
 
 ## License
 
-<!-- TODO: choose and add a LICENSE file before publication. -->
+Code: Apache License 2.0 (see `LICENSE` and `NOTICE`).
+
+The two technical reports are released under the same license; reuse with
+attribution to SilicMind (硅心实验室) is welcome.
